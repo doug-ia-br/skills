@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../docs/assets/skills/sabatina.svg" alt="Animação da skill sabatina" width="100%">
+  <img src="../../../docs/assets/skills/sabatina.webp" alt="Animação da skill sabatina" width="100%">
 </p>
 
 # Sabatina

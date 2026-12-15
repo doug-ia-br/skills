@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../docs/assets/skills/vibe-doc.svg" alt="Animação da skill vibe-doc" width="100%">
+  <img src="../../../docs/assets/skills/vibe-doc.webp" alt="Animação da skill vibe-doc" width="100%">
 </p>
 
 # Vibe Doc

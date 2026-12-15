@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../docs/assets/skills/auditoria-de-tokens.svg" alt="Animação da skill auditoria-de-tokens" width="100%">
+  <img src="../../../docs/assets/skills/auditoria-de-tokens.webp" alt="Animação da skill auditoria-de-tokens" width="100%">
 </p>
 
 # Auditoria de tokens

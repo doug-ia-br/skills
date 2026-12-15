@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../docs/assets/skills/degrau-mais-baixo.svg" alt="Animação da skill degrau-mais-baixo" width="100%">
+  <img src="../../../docs/assets/skills/degrau-mais-baixo.webp" alt="Animação da skill degrau-mais-baixo" width="100%">
 </p>
 
 # Degrau mais baixo

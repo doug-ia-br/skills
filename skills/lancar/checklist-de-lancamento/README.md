@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../docs/assets/skills/checklist-de-lancamento.svg" alt="Animação da skill checklist-de-lancamento" width="100%">
+  <img src="../../../docs/assets/skills/checklist-de-lancamento.webp" alt="Animação da skill checklist-de-lancamento" width="100%">
 </p>
 
 # Checklist de lançamento

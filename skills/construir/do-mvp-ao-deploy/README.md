@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../docs/assets/skills/do-mvp-ao-deploy.svg" alt="Animação da skill do-mvp-ao-deploy" width="100%">
+  <img src="../../../docs/assets/skills/do-mvp-ao-deploy.webp" alt="Animação da skill do-mvp-ao-deploy" width="100%">
 </p>
 
 # Do MVP ao deploy
