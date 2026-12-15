@@ -13,6 +13,10 @@
 
 Funcionam no Claude Code, Codex, Cursor, Antigravity, Copilot e em qualquer agente compatível com Agent Skills. Grátis e abertas. Testadas no meu laboratório, que você acompanha em [doug.ia.br](https://doug.ia.br).
 
+<p align="center">
+  <img src="docs/assets/skills/jornada.svg" alt="A jornada das skills: degrau mais baixo, sabatina, vibe-doc, do MVP ao deploy, checklist de lançamento e auditoria de tokens" width="100%">
+</p>
+
 ## Instalar
 
 Todas de uma vez, no projeto:
@@ -42,29 +46,39 @@ Organizadas pela jornada de quem coloca produto no ar.
 
 ### Começar
 
+<a href="skills/comecar/vibe-doc/README.md"><img src="docs/assets/skills/vibe-doc.svg" alt="vibe-doc" width="100%"></a>
+<a href="skills/comecar/sabatina/README.md"><img src="docs/assets/skills/sabatina.svg" alt="sabatina" width="100%"></a>
+<a href="skills/comecar/degrau-mais-baixo/README.md"><img src="docs/assets/skills/degrau-mais-baixo.svg" alt="degrau-mais-baixo" width="100%"></a>
+
 | Skill | O que faz | Peça assim |
 |---|---|---|
-| [`vibe-doc`](skills/comecar/vibe-doc/SKILL.md) | Entrevista você e escreve o briefing que a IA lê antes de construir: AGENTS.md, DESIGN.md e a pasta docs. [Guia completo](docs/vibe-doc.md) | "Cria o Vibe Doc desse projeto" |
-| [`sabatina`](skills/comecar/sabatina/SKILL.md) | Te interroga sobre o plano, uma pergunta por vez, com a resposta recomendada, até fechar todas as decisões | "Me sabatina sobre essa ideia" |
-| [`degrau-mais-baixo`](skills/comecar/degrau-mais-baixo/SKILL.md) | Testa se dá pra resolver sem IA antes de usar IA, e faz a conta de manter | "Precisa mesmo de IA aqui?" |
+| [`vibe-doc`](skills/comecar/vibe-doc/README.md) | Entrevista você e escreve o briefing que a IA lê antes de construir: AGENTS.md, DESIGN.md e a pasta docs. [Guia completo](docs/vibe-doc.md) | "Cria o Vibe Doc desse projeto" |
+| [`sabatina`](skills/comecar/sabatina/README.md) | Te interroga sobre o plano, uma pergunta por vez, com a resposta recomendada, até fechar todas as decisões | "Me sabatina sobre essa ideia" |
+| [`degrau-mais-baixo`](skills/comecar/degrau-mais-baixo/README.md) | Testa se dá pra resolver sem IA antes de usar IA, e faz a conta de manter | "Precisa mesmo de IA aqui?" |
 
 ### Construir
 
+<a href="skills/construir/do-mvp-ao-deploy/README.md"><img src="docs/assets/skills/do-mvp-ao-deploy.svg" alt="do-mvp-ao-deploy" width="100%"></a>
+
 | Skill | O que faz | Peça assim |
 |---|---|---|
-| [`do-mvp-ao-deploy`](skills/construir/do-mvp-ao-deploy/SKILL.md) | Quebra o MVP em fatias pequenas que vão ao ar uma de cada vez, com o prompt pronto de cada fatia | "Por onde eu começo a construir?" |
+| [`do-mvp-ao-deploy`](skills/construir/do-mvp-ao-deploy/README.md) | Quebra o MVP em fatias pequenas que vão ao ar uma de cada vez, com o prompt pronto de cada fatia | "Por onde eu começo a construir?" |
 
 ### Lançar
 
+<a href="skills/lancar/checklist-de-lancamento/README.md"><img src="docs/assets/skills/checklist-de-lancamento.svg" alt="checklist-de-lancamento" width="100%"></a>
+
 | Skill | O que faz | Peça assim |
 |---|---|---|
-| [`checklist-de-lancamento`](skills/lancar/checklist-de-lancamento/SKILL.md) | Revisa segredos, permissões do banco, custo de IA, erros, analytics e LGPD antes de abrir pra gente de fora | "Revisa antes de eu lançar" |
+| [`checklist-de-lancamento`](skills/lancar/checklist-de-lancamento/README.md) | Revisa segredos, permissões do banco, custo de IA, erros, analytics e LGPD antes de abrir pra gente de fora | "Revisa antes de eu lançar" |
 
 ### Operar
 
+<a href="skills/operar/auditoria-de-tokens/README.md"><img src="docs/assets/skills/auditoria-de-tokens.svg" alt="auditoria-de-tokens" width="100%"></a>
+
 | Skill | O que faz | Peça assim |
 |---|---|---|
-| [`auditoria-de-tokens`](skills/operar/auditoria-de-tokens/SKILL.md) | Mostra onde o agente está queimando tokens e o que cortar sem perder qualidade | "Por que estou gastando tanto?" |
+| [`auditoria-de-tokens`](skills/operar/auditoria-de-tokens/README.md) | Mostra onde o agente está queimando tokens e o que cortar sem perder qualidade | "Por que estou gastando tanto?" |
 
 ## Um caminho sugerido
 
