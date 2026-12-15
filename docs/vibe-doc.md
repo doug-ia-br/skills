@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dssiqueira/skill-vibe-doc/raw/main/assets/vibe-doc.mp4"><img src="assets/demo.gif" alt="Demonstração: instalar a skill, pedir o Vibe Doc e receber os arquivos" width="800"></a><br>
-  <sub><a href="https://github.com/dssiqueira/skill-vibe-doc/raw/main/assets/vibe-doc.mp4">Assista ao vídeo completo, com narração (42s)</a> · <a href="https://doug.ia.br/vibedoc#video">ou na página do Vibe Doc</a></sub>
+  <a href="assets/vibe-doc.mp4"><img src="assets/demo.gif" alt="Demonstração: instalar a skill, pedir o Vibe Doc e receber os arquivos" width="800"></a><br>
+  <sub><a href="assets/vibe-doc.mp4">Assista ao vídeo completo, com narração (42s)</a> · <a href="https://doug.ia.br/vibedoc#video">ou na página do Vibe Doc</a></sub>
 </p>
 
 ---
