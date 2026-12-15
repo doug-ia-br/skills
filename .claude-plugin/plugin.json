@@ -1,0 +1,21 @@
+{
+  "name": "doug-skills",
+  "version": "1.0.0",
+  "description": "Skills do doug.ia.br pra colocar produto no ar com IA: Vibe Doc, sabatina, degrau mais baixo, do MVP ao deploy, checklist de lançamento e auditoria de tokens. Em português.",
+  "author": {
+    "name": "Douglas Siqueira",
+    "url": "https://doug.ia.br"
+  },
+  "homepage": "https://doug.ia.br/skills",
+  "repository": "https://github.com/doug-ia-br/skills",
+  "license": "MIT",
+  "keywords": ["skills", "vibe-coding", "mvp", "deploy", "lancamento", "tokens", "pt-br"],
+  "skills": [
+    "./skills/comecar/vibe-doc",
+    "./skills/comecar/sabatina",
+    "./skills/comecar/degrau-mais-baixo",
+    "./skills/construir/do-mvp-ao-deploy",
+    "./skills/lancar/checklist-de-lancamento",
+    "./skills/operar/auditoria-de-tokens"
+  ]
+}
